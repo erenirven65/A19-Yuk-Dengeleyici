@@ -20,5 +20,17 @@
     "15_delivery_zip": "done"
   },
   "running_vms_note": "A19-Router, A19-Server1, A19-Server2 running headless for web panel (192.168.102.251:8080) & HAProxy stats (8404); A19-Client1 & A19-Client2 powered off to preserve host RAM.",
-  "client2_block_reason": "Host Windows 11 Hyper-V/VBS active (HypervisorPresent=True); VirtualBox 7.2.22 falls back to NEM mode where Windows 11 ISO triggers ACPI/MSR reset loop during WinPE boot (documented in VBox.log)."
+  "client2_block_reason": "Host Windows 11 Hyper-V/VBS active (HypervisorPresent=True); VirtualBox 7.2.22 falls back to NEM mode where Windows 11 ISO triggers ACPI/MSR reset loop during WinPE boot (documented in VBox.log).",
+  "student": {
+    "name": "EREN İRVEN",
+    "number": "25080410219",
+    "submission_date": "15.12.2026",
+    "presentation_date": "24.12.2026"
+  },
+  "links": {
+    "github": "https://github.com/erenirven65/A19-Yuk-Dengeleyici",
+    "panel_localhost": "http://localhost:8080",
+    "haproxy_stats_localhost": "http://localhost:8404/stats",
+    "backend_http_localhost": "http://localhost:18080/info"
+  }
 }
