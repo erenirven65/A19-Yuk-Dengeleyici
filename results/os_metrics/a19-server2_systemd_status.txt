@@ -1,0 +1,22 @@
+● a19-backend.service - A19 Load Balancer Backend Service (Server2 - CPUQuota 30%)
+     Loaded: loaded (/etc/systemd/system/a19-backend.service; enabled; preset: enabled)
+    Drop-In: /run/systemd/system.control/a19-backend.service.d
+             └─50-CPUQuota.conf
+     Active: active (running) since Tue 2026-12-15 12:23:14 UTC; 30min ago
+   Main PID: 5855 (uvicorn)
+      Tasks: 2 (limit: 1108)
+     Memory: 47.5M (max: 512.0M available: 464.4M peak: 49.5M)
+        CPU: 14min 47.054s
+     CGroup: /system.slice/a19-backend.service
+             └─5855 /opt/a19-backend/venv/bin/python3 /opt/a19-backend/venv/bin/uvicorn app:app --host 192.168.101.6 --port 8000 --workers 1 --log-level info
+
+Dec 15 12:53:23 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:60414 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:24 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51334 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:25 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51342 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:26 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51356 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:27 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51368 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:28 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51374 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:29 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51378 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:30 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51386 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:31 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51392 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:32 a19-server2 uvicorn[5855]: INFO:     192.168.101.251:51394 - "GET /health HTTP/1.0" 200 OK

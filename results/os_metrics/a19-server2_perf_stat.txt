@@ -1,0 +1,14 @@
+
+ Performance counter stats for 'sleep 1':
+
+             17.08 msec task-clock                       #    0.017 CPUs utilized             
+                 4      context-switches                 #  234.227 /sec                      
+                 0      cpu-migrations                   #    0.000 /sec                      
+                78      page-faults                      #    4.567 K/sec                     
+
+       1.017084964 seconds time elapsed
+
+       0.018594000 seconds user
+       0.001549000 seconds sys
+
+

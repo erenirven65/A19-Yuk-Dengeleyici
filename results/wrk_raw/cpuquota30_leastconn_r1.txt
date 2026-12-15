@@ -1,0 +1,15 @@
+Running 6s test @ http://192.168.102.251/api/work?iterations=20000
+  2 threads and 16 connections
+  Thread Stats   Avg      Stdev     Max   +/- Stdev
+    Latency     1.42s     1.07s    3.93s    84.00%
+    Req/Sec    13.06     16.26    59.00     87.50%
+  Latency Distribution
+     50%    1.16s 
+     75%    2.06s 
+     90%    3.68s 
+     99%    3.93s 
+  67 requests in 6.13s, 24.00KB read
+Requests/sec:     10.93
+Transfer/sec:      3.92KB
+A19STATS mean_ms=1415.049 p50_ms=1160.472 p95_ms=3825.399 p99_ms=3933.077 max_ms=3933.077 requests=67 duration_us=6127377
+A19ERRORS connect=0 read=0 write=0 status=0 timeout=0

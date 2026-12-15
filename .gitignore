@@ -1,0 +1,33 @@
+# Secrets and credentials (never commit)
+.secrets/
+*.key
+*.pem
+*id_ed25519*
+*id_rsa*
+*.env
+.env.*
+credentials*.json
+credentials*.txt
+
+# VirtualBox ISOs and disk images
+*.iso
+*.vdi
+*.vmdk
+*.vhd
+*.ova
+*.ovf
+VMs/
+ISOs/
+Logs/
+
+# Python / OS / Editor
+__pycache__/
+*.py[cod]
+*.venv/
+venv/
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+~$*.docx
+~$*.pptx

@@ -1,0 +1,154 @@
+=== 2026-12-15T12:23:38Z netem: netem_none [] ===
+qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+rtt min/avg/max/mdev = 3.017/8.560/25.837/8.696 ms
+  -> netem_none roundrobin r1: avg=418.3ms p95=648.7ms p99=711.2ms rps=36.1 fail=0 s1=118 s2=118
+  -> netem_none roundrobin r2: avg=426.3ms p95=577.8ms p99=605.9ms rps=0.1 fail=0 s1=49 s2=49
+  -> netem_none roundrobin r3: avg=151.4ms p95=352.9ms p99=447.3ms rps=107.4 fail=656 s1=0 s2=0
+  -> netem_none roundrobin r4: avg=87.3ms p95=257.3ms p99=441.5ms rps=199.6 fail=1226 s1=0 s2=0
+  -> netem_none roundrobin r5: avg=367.7ms p95=2023.6ms p99=2373.1ms rps=385.4 fail=2339 s1=0 s2=0
+  -> netem_none leastconn r1: avg=54.0ms p95=132.8ms p99=204.2ms rps=313.5 fail=1897 s1=0 s2=0
+  -> netem_none leastconn r2: avg=31.6ms p95=73.8ms p99=103.5ms rps=517.5 fail=3156 s1=0 s2=0
+  -> netem_none leastconn r3: avg=21.3ms p95=35.9ms p99=56.3ms rps=740.3 fail=4516 s1=0 s2=0
+  -> netem_none leastconn r4: avg=20.9ms p95=37.1ms p99=80.6ms rps=779.2 fail=4754 s1=0 s2=0
+  -> netem_none leastconn r5: avg=22.9ms p95=47.0ms p99=74.5ms rps=702.6 fail=4278 s1=0 s2=0
+  -> netem_none weighted r1: avg=19.3ms p95=31.9ms p99=39.9ms rps=807.3 fail=4924 s1=0 s2=0
+  -> netem_none weighted r2: avg=35.6ms p95=118.7ms p99=321.4ms rps=592.9 fail=3615 s1=0 s2=0
+  -> netem_none weighted r3: avg=32.8ms p95=76.8ms p99=136.3ms rps=514.5 fail=3097 s1=0 s2=0
+  -> netem_none weighted r4: avg=50.5ms p95=201.6ms p99=531.1ms rps=485.4 fail=2955 s1=0 s2=0
+  -> netem_none weighted r5: avg=38.0ms p95=104.1ms p99=147.7ms rps=444.5 fail=2712 s1=0 s2=0
+=== 2026-12-15T12:41:38Z netem: netem_delay50 [delay 50ms] ===
+qdisc netem 8001: root refcnt 2 limit 1000 delay 50ms
+rtt min/avg/max/mdev = 54.411/63.487/92.769/14.716 ms
+  -> netem_delay50 roundrobin r1: avg=51.7ms p95=107.2ms p99=159.8ms rps=305.0 fail=1861 s1=0 s2=0
+  -> netem_delay50 roundrobin r2: avg=164.5ms p95=883.5ms p99=1287.3ms rps=198.9 fail=1205 s1=0 s2=0
+  -> netem_delay50 roundrobin r3: avg=36.2ms p95=114.0ms p99=202.7ms rps=433.9 fail=2652 s1=0 s2=0
+  -> netem_delay50 roundrobin r4: avg=72.9ms p95=218.1ms p99=501.0ms rps=267.3 fail=1625 s1=0 s2=0
+  -> netem_delay50 roundrobin r5: avg=30.6ms p95=70.1ms p99=107.6ms rps=539.2 fail=3266 s1=0 s2=0
+  -> netem_delay50 leastconn r1: avg=95.1ms p95=443.4ms p99=733.8ms rps=250.5 fail=1511 s1=0 s2=0
+  -> netem_delay50 leastconn r2: avg=45.9ms p95=79.5ms p99=109.9ms rps=338.5 fail=2052 s1=0 s2=0
+  -> netem_delay50 leastconn r3: avg=62.9ms p95=409.8ms p99=730.3ms rps=705.1 fail=4279 s1=0 s2=0
+  -> netem_delay50 leastconn r4: avg=17.4ms p95=28.6ms p99=37.3ms rps=893.2 fail=5423 s1=0 s2=0
+  -> netem_delay50 leastconn r5: avg=67.6ms p95=111.2ms p99=163.1ms rps=232.0 fail=1415 s1=0 s2=0
+  -> netem_delay50 weighted r1: avg=16.7ms p95=28.2ms p99=35.0ms rps=927.3 fail=5633 s1=0 s2=0
+  -> netem_delay50 weighted r2: avg=41.1ms p95=80.0ms p99=120.7ms rps=389.2 fail=2364 s1=0 s2=0
+  -> netem_delay50 weighted r3: avg=24.4ms p95=59.1ms p99=100.0ms rps=697.4 fail=4222 s1=0 s2=0
+  -> netem_delay50 weighted r4: avg=44.4ms p95=91.6ms p99=139.0ms rps=357.6 fail=2158 s1=0 s2=0
+  -> netem_delay50 weighted r5: avg=66.1ms p95=140.2ms p99=187.0ms rps=230.6 fail=1428 s1=0 s2=0
+=== 2026-12-15T12:46:08Z netem: netem_delay100 [delay 100ms] ===
+qdisc netem 8002: root refcnt 2 limit 1000 delay 100ms
+rtt min/avg/max/mdev = 103.359/105.155/106.837/1.388 ms
+  -> netem_delay100 roundrobin r1: avg=50.3ms p95=247.1ms p99=412.1ms rps=552.5 fail=3353 s1=0 s2=0
+  -> netem_delay100 roundrobin r2: avg=27.9ms p95=76.3ms p99=241.3ms rps=737.0 fail=4446 s1=0 s2=0
+  -> netem_delay100 roundrobin r3: avg=60.7ms p95=95.5ms p99=128.0ms rps=257.2 fail=1567 s1=0 s2=0
+  -> netem_delay100 roundrobin r4: avg=62.3ms p95=100.9ms p99=218.3ms rps=233.6 fail=1416 s1=0 s2=0
+  -> netem_delay100 roundrobin r5: avg=52.8ms p95=86.5ms p99=121.3ms rps=297.4 fail=1791 s1=0 s2=0
+  -> netem_delay100 leastconn r1: avg=34.4ms p95=72.2ms p99=107.8ms rps=467.9 fail=2821 s1=0 s2=0
+  -> netem_delay100 leastconn r2: avg=40.2ms p95=225.7ms p99=482.1ms rps=779.2 fail=4753 s1=0 s2=0
+  -> netem_delay100 leastconn r3: avg=24.4ms p95=61.1ms p99=87.5ms rps=694.7 fail=4232 s1=0 s2=0
+  -> netem_delay100 leastconn r4: avg=121.8ms p95=600.8ms p99=943.2ms rps=291.0 fail=1758 s1=0 s2=0
+  -> netem_delay100 leastconn r5: avg=35.4ms p95=61.8ms p99=94.0ms rps=441.4 fail=2661 s1=0 s2=0
+  -> netem_delay100 weighted r1: avg=62.9ms p95=273.4ms p99=568.8ms rps=380.1 fail=2310 s1=0 s2=0
+  -> netem_delay100 weighted r2: avg=32.7ms p95=56.9ms p99=68.4ms rps=477.6 fail=2883 s1=0 s2=0
+  -> netem_delay100 weighted r3: avg=94.1ms p95=467.5ms p99=632.9ms rps=309.7 fail=1887 s1=0 s2=0
+  -> netem_delay100 weighted r4: avg=31.9ms p95=67.7ms p99=113.7ms rps=504.5 fail=3047 s1=0 s2=0
+  -> netem_delay100 weighted r5: avg=55.7ms p95=165.6ms p99=247.2ms rps=328.1 fail=1997 s1=0 s2=0
+=== 2026-12-15T12:50:41Z netem: netem_loss1 [loss 1%] ===
+qdisc netem 8003: root refcnt 2 limit 1000 loss 1%
+rtt min/avg/max/mdev = 2.021/11.129/39.268/14.304 ms
+  -> netem_loss1 roundrobin r1: avg=43.1ms p95=124.0ms p99=172.8ms rps=403.2 fail=2458 s1=0 s2=0
+  -> netem_loss1 roundrobin r2: avg=200.5ms p95=692.4ms p99=863.8ms rps=125.7 fail=643 s1=74 s2=58
+  -> netem_loss1 roundrobin r3: avg=463.0ms p95=1028.4ms p99=1407.1ms rps=34.0 fail=0 s1=111 s2=111
+  -> netem_loss1 roundrobin r4: avg=306.1ms p95=426.9ms p99=503.2ms rps=50.6 fail=0 s1=160 s2=159
+  -> netem_loss1 roundrobin r5: avg=340.1ms p95=704.0ms p99=845.3ms rps=45.9 fail=0 s1=147 s2=148
+  -> netem_loss1 leastconn r1: avg=274.5ms p95=363.6ms p99=494.6ms rps=56.2 fail=0 s1=179 s2=180
+  -> netem_loss1 leastconn r2: avg=287.3ms p95=412.1ms p99=520.7ms rps=54.1 fail=0 s1=173 s2=168
+  -> netem_loss1 leastconn r3: avg=289.7ms p95=411.5ms p99=936.9ms rps=54.3 fail=0 s1=168 s2=178
+  -> netem_loss1 leastconn r4: avg=298.9ms p95=654.3ms p99=1230.5ms rps=55.5 fail=0 s1=177 s2=175
+  -> netem_loss1 leastconn r5: avg=295.3ms p95=418.8ms p99=1033.9ms rps=53.6 fail=0 s1=171 s2=172
+  -> netem_loss1 weighted r1: avg=516.5ms p95=1145.6ms p99=1574.7ms rps=29.2 fail=0 s1=146 s2=48
+  -> netem_loss1 weighted r2: avg=762.3ms p95=1224.0ms p99=1317.2ms rps=19.4 fail=0 s1=100 s2=34
+  -> netem_loss1 weighted r3: avg=405.9ms p95=703.4ms p99=755.9ms rps=37.2 fail=0 s1=183 s2=60
+  -> netem_loss1 weighted r4: avg=374.0ms p95=796.3ms p99=1433.2ms rps=43.2 fail=0 s1=209 s2=70
+  -> netem_loss1 weighted r5: avg=361.9ms p95=721.3ms p99=1407.7ms rps=44.2 fail=0 s1=211 s2=71
+[enp0s8] qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+[enp0s9] qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+[OK] tc netem temizlendi.
+[OK] Ozet: /opt/a19-router/results/network_netem_summary.csv
+[OK] tc netem testleri tamamlandi, ag normale donduruldu.
+=== 2026-12-15T12:54:41Z netem: netem_none [] on enp0s9 ===
+qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+rtt min/avg/max/mdev = 0.582/1.700/3.984/1.254 ms
+  -> netem_none roundrobin r1: avg=687.9ms p95=1299.0ms p99=1421.8ms rps=19.6 fail=0 s1=58 s2=57
+  -> netem_none roundrobin r2: avg=455.0ms p95=857.8ms p99=1145.4ms rps=33.5 fail=0 s1=93 s2=93
+  -> netem_none roundrobin r3: avg=719.1ms p95=1151.5ms p99=1497.9ms rps=17.5 fail=0 s1=52 s2=53
+  -> netem_none roundrobin r4: avg=463.8ms p95=812.6ms p99=1243.4ms rps=34.0 fail=0 s1=95 s2=94
+  -> netem_none roundrobin r5: avg=400.2ms p95=818.5ms p99=988.0ms rps=39.0 fail=0 s1=107 s2=107
+  -> netem_none leastconn r1: avg=286.9ms p95=376.5ms p99=409.4ms rps=53.6 fail=0 s1=141 s2=147
+  -> netem_none leastconn r2: avg=381.2ms p95=620.2ms p99=708.4ms rps=40.5 fail=0 s1=103 s2=117
+  -> netem_none leastconn r3: avg=273.1ms p95=351.0ms p99=382.8ms rps=56.1 fail=0 s1=148 s2=153
+  -> netem_none leastconn r4: avg=275.8ms p95=366.0ms p99=397.1ms rps=55.3 fail=0 s1=151 s2=146
+  -> netem_none leastconn r5: avg=275.5ms p95=370.7ms p99=408.6ms rps=55.9 fail=0 s1=149 s2=151
+  -> netem_none weighted r1: avg=582.9ms p95=1305.9ms p99=1473.9ms rps=24.3 fail=0 s1=103 s2=34
+  -> netem_none weighted r2: avg=367.6ms p95=564.0ms p99=603.4ms rps=40.6 fail=0 s1=167 s2=56
+  -> netem_none weighted r3: avg=392.9ms p95=731.5ms p99=813.9ms rps=37.2 fail=0 s1=154 s2=51
+  -> netem_none weighted r4: avg=553.8ms p95=955.3ms p99=993.1ms rps=26.7 fail=0 s1=114 s2=38
+  -> netem_none weighted r5: avg=317.1ms p95=472.5ms p99=522.7ms rps=48.4 fail=0 s1=197 s2=65
+=== 2026-12-15T12:56:53Z netem: netem_delay50 [delay 50ms] on enp0s9 ===
+qdisc netem 8004: root refcnt 2 limit 1000 delay 50ms
+rtt min/avg/max/mdev = 50.814/51.785/52.910/0.751 ms
+  -> netem_delay50 roundrobin r1: avg=280.4ms p95=347.7ms p99=381.6ms rps=55.4 fail=0 s1=149 s2=149
+  -> netem_delay50 roundrobin r2: avg=536.9ms p95=918.3ms p99=1015.9ms rps=27.8 fail=0 s1=79 s2=78
+  -> netem_delay50 roundrobin r3: avg=290.1ms p95=448.0ms p99=549.7ms rps=53.1 fail=0 s1=143 s2=143
+  -> netem_delay50 roundrobin r4: avg=675.3ms p95=875.9ms p99=942.1ms rps=21.7 fail=0 s1=63 s2=63
+  -> netem_delay50 roundrobin r5: avg=691.6ms p95=968.6ms p99=1000.9ms rps=20.4 fail=0 s1=60 s2=60
+  -> netem_delay50 leastconn r1: avg=414.0ms p95=505.0ms p99=526.0ms rps=36.1 fail=0 s1=102 s2=97
+  -> netem_delay50 leastconn r2: avg=624.2ms p95=806.8ms p99=890.2ms rps=23.6 fail=0 s1=65 s2=68
+  -> netem_delay50 leastconn r3: avg=624.2ms p95=801.9ms p99=871.6ms rps=22.7 fail=0 s1=63 s2=67
+  -> netem_delay50 leastconn r4: avg=874.6ms p95=1649.9ms p99=1927.1ms rps=14.6 fail=0 s1=44 s2=46
+  -> netem_delay50 leastconn r5: avg=432.1ms p95=732.0ms p99=767.2ms rps=35.0 fail=0 s1=96 s2=97
+  -> netem_delay50 weighted r1: avg=489.8ms p95=886.5ms p99=979.8ms rps=30.3 fail=0 s1=128 s2=42
+  -> netem_delay50 weighted r2: avg=504.7ms p95=996.0ms p99=1112.8ms rps=29.6 fail=0 s1=124 s2=42
+  -> netem_delay50 weighted r3: avg=417.2ms p95=612.3ms p99=627.1ms rps=35.5 fail=0 s1=148 s2=49
+  -> netem_delay50 weighted r4: avg=431.1ms p95=698.1ms p99=721.2ms rps=33.8 fail=0 s1=140 s2=47
+  -> netem_delay50 weighted r5: avg=522.9ms p95=797.0ms p99=856.3ms rps=27.1 fail=0 s1=116 s2=38
+=== 2026-12-15T12:59:18Z netem: netem_delay100 [delay 100ms] on enp0s9 ===
+qdisc netem 8005: root refcnt 2 limit 1000 delay 100ms
+rtt min/avg/max/mdev = 101.409/102.791/103.971/0.965 ms
+  -> netem_delay100 roundrobin r1: avg=381.6ms p95=561.2ms p99=640.4ms rps=38.1 fail=0 s1=105 s2=104
+  -> netem_delay100 roundrobin r2: avg=345.7ms p95=425.2ms p99=442.8ms rps=44.6 fail=0 s1=121 s2=121
+  -> netem_delay100 roundrobin r3: avg=341.6ms p95=470.9ms p99=698.5ms rps=43.6 fail=0 s1=119 s2=119
+  -> netem_delay100 roundrobin r4: avg=377.3ms p95=585.2ms p99=604.6ms rps=40.3 fail=0 s1=108 s2=109
+  -> netem_delay100 roundrobin r5: avg=345.1ms p95=449.6ms p99=486.8ms rps=44.1 fail=0 s1=120 s2=120
+  -> netem_delay100 leastconn r1: avg=396.1ms p95=537.0ms p99=604.8ms rps=36.8 fail=0 s1=101 s2=101
+  -> netem_delay100 leastconn r2: avg=437.9ms p95=709.8ms p99=810.4ms rps=33.9 fail=0 s1=95 s2=92
+  -> netem_delay100 leastconn r3: avg=342.2ms p95=422.0ms p99=451.9ms rps=44.9 fail=0 s1=122 s2=123
+  -> netem_delay100 leastconn r4: avg=350.9ms p95=439.6ms p99=502.5ms rps=42.4 fail=0 s1=115 s2=117
+  -> netem_delay100 leastconn r5: avg=339.6ms p95=417.6ms p99=449.2ms rps=44.3 fail=0 s1=122 s2=119
+  -> netem_delay100 weighted r1: avg=431.1ms p95=698.5ms p99=795.0ms rps=34.4 fail=0 s1=144 s2=47
+  -> netem_delay100 weighted r2: avg=355.8ms p95=505.9ms p99=522.9ms rps=42.2 fail=0 s1=172 s2=58
+  -> netem_delay100 weighted r3: avg=508.6ms p95=1085.7ms p99=1462.1ms rps=25.9 fail=0 s1=110 s2=36
+  -> netem_delay100 weighted r4: avg=1128.1ms p95=1730.0ms p99=1887.0ms rps=10.9 fail=0 s1=53 s2=18
+  -> netem_delay100 weighted r5: avg=1019.7ms p95=1587.2ms p99=1617.5ms rps=13.9 fail=0 s1=64 s2=22
+=== 2026-12-15T13:01:51Z netem: netem_loss1 [loss 1%] on enp0s9 ===
+qdisc netem 8006: root refcnt 2 limit 1000 loss 1%
+rtt min/avg/max/mdev = 1.123/7.903/25.988/9.339 ms
+  -> netem_loss1 roundrobin r1: avg=883.2ms p95=1661.7ms p99=1715.8ms rps=15.2 fail=0 s1=47 s2=46
+  -> netem_loss1 roundrobin r2: avg=821.2ms p95=1130.5ms p99=1289.0ms rps=17.9 fail=0 s1=53 s2=54
+  -> netem_loss1 roundrobin r3: avg=876.3ms p95=1355.2ms p99=1538.5ms rps=17.2 fail=0 s1=52 s2=52
+  -> netem_loss1 roundrobin r4: avg=472.1ms p95=862.0ms p99=981.8ms rps=30.7 fail=0 s1=86 s2=85
+  -> netem_loss1 roundrobin r5: avg=486.7ms p95=878.1ms p99=957.5ms rps=29.2 fail=0 s1=81 s2=82
+  -> netem_loss1 leastconn r1: avg=493.5ms p95=835.0ms p99=962.5ms rps=29.2 fail=0 s1=80 s2=84
+  -> netem_loss1 leastconn r2: avg=483.9ms p95=905.0ms p99=1065.6ms rps=30.4 fail=0 s1=81 s2=88
+  -> netem_loss1 leastconn r3: avg=571.4ms p95=1163.8ms p99=1303.5ms rps=26.5 fail=0 s1=75 s2=74
+  -> netem_loss1 leastconn r4: avg=432.8ms p95=753.3ms p99=831.3ms rps=34.8 fail=0 s1=94 s2=98
+  -> netem_loss1 leastconn r5: avg=390.9ms p95=619.2ms p99=676.5ms rps=38.9 fail=0 s1=109 s2=104
+  -> netem_loss1 weighted r1: avg=359.3ms p95=555.9ms p99=630.5ms rps=41.6 fail=0 s1=171 s2=57
+  -> netem_loss1 weighted r2: avg=354.8ms p95=513.1ms p99=720.1ms rps=42.8 fail=0 s1=176 s2=58
+  -> netem_loss1 weighted r3: avg=355.9ms p95=608.6ms p99=644.9ms rps=41.9 fail=0 s1=172 s2=57
+  -> netem_loss1 weighted r4: avg=362.5ms p95=572.8ms p99=640.0ms rps=40.2 fail=0 s1=165 s2=56
+  -> netem_loss1 weighted r5: avg=375.1ms p95=625.5ms p99=671.9ms rps=39.7 fail=0 s1=164 s2=54
+[enp0s8] qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+[enp0s9] qdisc fq_codel 0: root refcnt 2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+[OK] tc netem temizlendi.
+[OK] Ozet: /opt/a19-router/results/network_netem_summary.csv
+[OK] tc netem testleri tamamlandi, ag normale donduruldu.

@@ -1,0 +1,44 @@
+table inet a19_filter {
+	chain input {
+		type filter hook input priority filter; policy drop;
+		iif "lo" accept
+		ct state established,related accept
+		ct state invalid drop
+		ip protocol icmp icmp type { echo-reply, destination-unreachable, echo-request, time-exceeded } limit rate 20/second burst 5 packets accept
+		iifname "enp0s3" ip saddr 10.0.2.0/24 tcp dport 22 accept
+		iifname "enp0s8" tcp dport 22 accept
+		iifname "enp0s9" tcp dport 22 accept
+		iifname "enp0s9" tcp dport { 80, 8080, 8404 } accept
+		iifname "enp0s8" tcp dport 8080 accept
+		limit rate 20/minute burst 5 packets log prefix "NFT-INPUT-DROP: "
+		counter packets 22 bytes 1500 drop
+	}
+
+	chain forward {
+		type filter hook forward priority filter; policy drop;
+		ct state established,related accept
+		ct state invalid drop
+		iifname "enp0s3" limit rate 20/minute burst 5 packets log prefix "NFT-WAN-BLOCK: "
+		iifname "enp0s3" counter packets 0 bytes 0 drop
+		iifname "enp0s8" oifname "enp0s3" udp dport 53 accept
+		iifname "enp0s8" oifname "enp0s3" tcp dport { 53, 80, 443 } accept
+		iifname "enp0s9" oifname "enp0s3" udp dport 53 accept
+		iifname "enp0s9" oifname "enp0s3" tcp dport { 53, 80, 443 } accept
+		iifname "enp0s9" oifname "enp0s3" ip protocol icmp accept
+		iifname "enp0s9" oifname "enp0s8" ip protocol icmp accept
+		iifname "enp0s8" oifname "enp0s9" ip protocol icmp accept
+		limit rate 20/minute burst 5 packets log prefix "NFT-FORWARD-DROP: "
+		counter packets 71 bytes 5108 drop
+	}
+
+	chain output {
+		type filter hook output priority filter; policy accept;
+	}
+}
+table ip a19_nat {
+	chain postrouting {
+		type nat hook postrouting priority srcnat; policy accept;
+		oifname "enp0s3" ip saddr 192.168.101.0/24 masquerade
+		oifname "enp0s3" ip saddr 192.168.102.0/24 masquerade
+	}
+}

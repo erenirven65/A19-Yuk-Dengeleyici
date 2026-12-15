@@ -1,0 +1,13 @@
+timestamp,source,test,target,expected,observed,result
+2026-12-15T12:05:21Z,client1,HAProxy HTTP,192.168.102.251:80,open,open,PASS
+2026-12-15T12:05:24Z,client1,HAProxy stats,192.168.102.251:8404,open,open,PASS
+2026-12-15T12:05:25Z,client1,Web panel,192.168.102.251:8080,open,open,PASS
+2026-12-15T12:05:26Z,client1,SSH yonetim,192.168.102.251:22,open,open,PASS
+2026-12-15T12:05:29Z,client1,Kapali port 3306,192.168.102.251:3306,closed,closed,PASS
+2026-12-15T12:05:37Z,client1,Kapali port 8000,192.168.102.251:8000,closed,closed,PASS
+2026-12-15T12:05:43Z,client1,Backend bypass S1,192.168.101.5:8000,closed,closed,PASS
+2026-12-15T12:05:50Z,client1,Backend bypass S2,192.168.101.6:8000,closed,closed,PASS
+2026-12-15T12:05:56Z,client1,LAN1 SSH bypass,192.168.101.5:22,closed,closed,PASS
+2026-12-15T12:06:04Z,server1,Router stats LAN1'den,192.168.101.251:8404,closed,closed,PASS
+2026-12-15T12:06:14Z,server1,NAT HTTPS cikisi,ubuntu.com:443,open,open,PASS
+2026-12-15T12:06:23Z,client1,NAT HTTPS cikisi,ubuntu.com:443,open,open,PASS

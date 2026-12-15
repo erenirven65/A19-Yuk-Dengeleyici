@@ -1,0 +1,33 @@
+[Unit]
+Description=A19 Load Balancer Backend Service (Server2 - CPUQuota 30%)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=a19app
+Group=a19app
+WorkingDirectory=/opt/a19-backend
+Environment="SERVER_NAME=Server2"
+Environment="SERVER_ID=server2"
+Environment="A19_LOG_DIR=/var/log/a19-backend"
+EnvironmentFile=-/etc/a19-backend/backend.env
+ExecStart=/opt/a19-backend/venv/bin/uvicorn app:app --host 192.168.101.6 --port 8000 --workers 1 --log-level info
+Restart=on-failure
+RestartSec=3
+
+# Resource & cgroup limits (yavaslatilmis backend kosulu)
+MemoryMax=512M
+CPUQuota=30%
+
+# Security hardening
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/log/a19-backend
+CapabilityBoundingSet=
+RestrictSUIDSGID=true
+
+[Install]
+WantedBy=multi-user.target

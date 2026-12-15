@@ -1,0 +1,586 @@
+5464  epoll_wait(3, [], 2, 89)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(56742), sin_addr=inet_addr("192.168.101.251")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(56742), sin_addr=inet_addr("192.168.101.251")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /health HTTP/1.0\r\n\r\n", 262144, 0, NULL, NULL) = 24
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5608  exit(0)                           = ?
+5608  +++ exited with 0 +++
+5606  sendto(5, "\0", 1, 0, NULL, 0 <unfinished ...>
+5589  exit(0)                           = ?
+5589  +++ exited with 0 +++
+5606  <... sendto resumed>)             = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 60) = 1
+5587  exit(0 <unfinished ...>
+5464  recvfrom(4,  <unfinished ...>
+5587  <... exit resumed>)               = ?
+5464  <... recvfrom resumed>"\0", 4096, 0, NULL, NULL) = 1
+5587  +++ exited with 0 +++
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.251:56742 "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 231, 0, NULL, 0) = 231
+5464  epoll_wait(3, [{events=EPOLLIN|EPOLLERR|EPOLLHUP, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  sendto(8, "{\"status\":\"healthy\",\"server\":\"Se"..., 154, 0, NULL, 0) = -1 ECONNRESET (Connection reset by peer)
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856654) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 53)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(60202), sin_addr=inet_addr("192.168.101.5")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(60202), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 74) = 1
+5464  recvfrom(8, "GET /api/test HTTP/1.1\r\nHost: 19"..., 262144, 0, NULL, NULL) = 89
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 73) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 73) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.5:60202 - "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 212, 0, NULL, 0) = 212
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"ok\":true,\"server\":\"Server1\",\"h"..., 123, 0, NULL, 0) = 123
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "", 262144, 0, NULL, NULL) = 0
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856724) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 62) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(60218), sin_addr=inet_addr("192.168.101.5")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(60218), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /api/test HTTP/1.1\r\nHost: 19"..., 262144, 0, NULL, NULL) = 89
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 47) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 46) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.5:60218 - "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 212, 0, NULL, 0) = 212
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"ok\":true,\"server\":\"Server1\",\"h"..., 123, 0, NULL, 0) = 123
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "", 262144, 0, NULL, NULL) = 0
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856724) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 40) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(60224), sin_addr=inet_addr("192.168.101.5")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(60224), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /api/test HTTP/1.1\r\nHost: 19"..., 262144, 0, NULL, NULL) = 89
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 27) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 27) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.5:60224 - "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 212, 0, NULL, 0) = 212
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"ok\":true,\"server\":\"Server1\",\"h"..., 123, 0, NULL, 0) = 123
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "", 262144, 0, NULL, NULL) = 0
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856724) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 19) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(60228), sin_addr=inet_addr("192.168.101.5")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(60228), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /api/test HTTP/1.1\r\nHost: 19"..., 262144, 0, NULL, NULL) = 89
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 4) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 3) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.5:60228 - "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 212, 0, NULL, 0) = 212
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"ok\":true,\"server\":\"Server1\",\"h"..., 123, 0, NULL, 0) = 123
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "", 262144, 0, NULL, NULL) = 0
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856724) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(60238), sin_addr=inet_addr("192.168.101.5")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(60238), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /api/test HTTP/1.1\r\nHost: 19"..., 262144, 0, NULL, NULL) = 89
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 85) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 84) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.5:60238 - "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 212, 0, NULL, 0) = 212
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"ok\":true,\"server\":\"Server1\",\"h"..., 123, 0, NULL, 0) = 123
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "", 262144, 0, NULL, NULL) = 0
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856724) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 80)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(56752), sin_addr=inet_addr("192.168.101.251")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(56752), sin_addr=inet_addr("192.168.101.251")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /health HTTP/1.0\r\n\r\n", 262144, 0, NULL, NULL) = 24
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 60) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.251:56752 "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 231, 0, NULL, 0) = 231
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"status\":\"healthy\",\"server\":\"Se"..., 154, 0, NULL, 0) = 154
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856654) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 49)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(58134), sin_addr=inet_addr("192.168.101.251")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(58134), sin_addr=inet_addr("192.168.101.251")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /health HTTP/1.0\r\n\r\n", 262144, 0, NULL, NULL) = 24
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 54) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.251:58134 "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 231, 0, NULL, 0) = 231
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"status\":\"healthy\",\"server\":\"Se"..., 154, 0, NULL, 0) = 154
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856654) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 43)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(58148), sin_addr=inet_addr("192.168.101.251")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(58148), sin_addr=inet_addr("192.168.101.251")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /health HTTP/1.0\r\n\r\n", 262144, 0, NULL, NULL) = 24
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 50) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.251:58148 "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 231, 0, NULL, 0) = 231
+5464  epoll_wait(3, [{events=EPOLLIN|EPOLLERR|EPOLLHUP, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  sendto(8, "{\"status\":\"healthy\",\"server\":\"Se"..., 153, 0, NULL, 0) = -1 ECONNRESET (Connection reset by peer)
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856654) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 39)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(58156), sin_addr=inet_addr("192.168.101.251")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(58156), sin_addr=inet_addr("192.168.101.251")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /health HTTP/1.0\r\n\r\n", 262144, 0, NULL, NULL) = 24
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5606  sendto(5, "\0", 1, 0, NULL, 0 <unfinished ...>
+5613  exit(0)                           = ?
+5613  +++ exited with 0 +++
+5606  <... sendto resumed>)             = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 42) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.251:58156 "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 231, 0, NULL, 0) = 231
+5464  epoll_wait(3, [{events=EPOLLIN|EPOLLERR|EPOLLHUP, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  sendto(8, "{\"status\":\"healthy\",\"server\":\"Se"..., 154, 0, NULL, 0) = -1 ECONNRESET (Connection reset by peer)
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856654) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 34)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=7, u64=138581414772743}}], 2, 100) = 1
+5464  accept4(7, {sa_family=AF_INET, sin_port=htons(58168), sin_addr=inet_addr("192.168.101.251")}, [16], SOCK_CLOEXEC) = 8
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [128 => 16]) = 0
+5464  ioctl(8, FIONBIO, [1])            = 0
+5464  accept4(7, 0x7ffe83856660, [16], SOCK_CLOEXEC) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  setsockopt(8, SOL_TCP, TCP_NODELAY, [1], 4) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  getsockname(8, {sa_family=AF_INET, sin_port=htons(8000), sin_addr=inet_addr("192.168.101.5")}, [16]) = 0
+5464  getpeername(8, {sa_family=AF_INET, sin_port=htons(58168), sin_addr=inet_addr("192.168.101.251")}, [16]) = 0
+5464  epoll_ctl(3, EPOLL_CTL_ADD, 8, {events=EPOLLIN, data={u32=8, u64=138581414772744}}) = 0
+5464  epoll_wait(3, [{events=EPOLLIN, data={u32=8, u64=138581414772744}}], 3, 0) = 1
+5464  recvfrom(8, "GET /health HTTP/1.0\r\n\r\n", 262144, 0, NULL, NULL) = 24
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3,  <unfinished ...>
+5475  exit(0)                           = ?
+5475  +++ exited with 0 +++
+5610  exit(0)                           = ?
+5610  +++ exited with 0 +++
+5603  exit(0)                           = ?
+5603  +++ exited with 0 +++
+5609  exit(0)                           = ?
+5609  +++ exited with 0 +++
+5607  exit(0)                           = ?
+5607  +++ exited with 0 +++
+5604  exit(0)                           = ?
+5604  +++ exited with 0 +++
+5585  exit(0)                           = ?
+5585  +++ exited with 0 +++
+5605  exit(0)                           = ?
+5605  +++ exited with 0 +++
+5611  exit(0)                           = ?
+5611  +++ exited with 0 +++
+5606  sendto(5, "\0", 1, 0, NULL, 0)    = 1
+5464  <... epoll_wait resumed>[{events=EPOLLIN, data={u32=4, u64=138581414772740}}], 3, 33) = 1
+5464  recvfrom(4, "\0", 4096, 0, NULL, NULL) = 1
+5464  recvfrom(4, 0x3729f450, 4096, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  write(1, "INFO:     192.168.101.251:58168 "..., 64) = 64
+5464  sendto(8, "HTTP/1.1 200 OK\r\ndate: Tue, 15 D"..., 231, 0, NULL, 0) = 231
+5464  epoll_wait(3, [], 3, 0)           = 0
+5464  sendto(8, "{\"status\":\"healthy\",\"server\":\"Se"..., 154, 0, NULL, 0) = 154
+5464  epoll_ctl(3, EPOLL_CTL_DEL, 8, 0x7ffe83856654) = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  close(8)                          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 17)          = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3, [], 2, 100)         = 0
+5464  epoll_wait(3, [], 2, 0)           = 0
+5464  epoll_wait(3,  <detached ...>

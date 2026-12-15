@@ -1,0 +1,66 @@
+=== 2026-12-15T12:06:35Z Kosul: normal ===
+  -> normal roundrobin r1: avg=888.4ms p95=1708.4ms p99=1837.2ms rps=16.6 fail=0 s1=59 s2=58
+  -> normal roundrobin r2: avg=997.6ms p95=2037.7ms p99=2176.4ms rps=14.9 fail=0 s1=53 s2=54
+  -> normal roundrobin r3: avg=570.6ms p95=878.7ms p99=993.0ms rps=26.6 fail=0 s1=89 s2=89
+  -> normal roundrobin r4: avg=917.5ms p95=1644.1ms p99=1736.8ms rps=16.6 fail=0 s1=59 s2=58
+  -> normal roundrobin r5: avg=462.8ms p95=598.4ms p99=664.9ms rps=32.8 fail=0 s1=107 s2=108
+  -> normal leastconn r1: avg=457.0ms p95=567.3ms p99=643.2ms rps=33.4 fail=0 s1=111 s2=107
+  -> normal leastconn r2: avg=452.0ms p95=575.1ms p99=644.1ms rps=33.7 fail=0 s1=109 s2=109
+  -> normal leastconn r3: avg=449.2ms p95=595.0ms p99=651.8ms rps=34.4 fail=0 s1=112 s2=113
+  -> normal leastconn r4: avg=495.6ms p95=624.8ms p99=707.7ms rps=30.8 fail=0 s1=99 s2=105
+  -> normal leastconn r5: avg=481.6ms p95=675.8ms p99=825.0ms rps=32.0 fail=0 s1=107 s2=101
+  -> normal weighted r1: avg=611.5ms p95=989.0ms p99=1099.8ms rps=23.8 fail=0 s1=121 s2=40
+  -> normal weighted r2: avg=555.9ms p95=884.0ms p99=975.8ms rps=26.5 fail=0 s1=133 s2=44
+  -> normal weighted r3: avg=538.1ms p95=819.4ms p99=892.0ms rps=27.6 fail=0 s1=137 s2=46
+  -> normal weighted r4: avg=771.2ms p95=1204.9ms p99=1253.5ms rps=18.5 fail=0 s1=97 s2=32
+  -> normal weighted r5: avg=559.8ms p95=872.2ms p99=954.5ms rps=26.9 fail=0 s1=135 s2=45
+=== 2026-12-15T12:09:25Z Kosul: cpuquota30 ===
+  -> cpuquota30 roundrobin r1: avg=1143.9ms p95=3002.9ms p99=3185.8ms rps=12.8 fail=0 s1=66 s2=27
+  -> cpuquota30 roundrobin r2: avg=1114.7ms p95=1900.9ms p99=4534.0ms rps=3.6 fail=0 s1=22 s2=16
+  -> cpuquota30 roundrobin r3: avg=1196.5ms p95=3124.3ms p99=3264.1ms rps=13.2 fail=0 s1=69 s2=27
+  -> cpuquota30 roundrobin r4: avg=1292.2ms p95=2987.0ms p99=3170.1ms rps=11.3 fail=0 s1=63 s2=22
+  -> cpuquota30 roundrobin r5: avg=1557.8ms p95=3538.4ms p99=3546.6ms rps=9.0 fail=0 s1=50 s2=21
+  -> cpuquota30 leastconn r1: avg=1415.0ms p95=3825.4ms p99=3933.1ms rps=10.9 fail=0 s1=67 s2=16
+  -> cpuquota30 leastconn r2: avg=1064.0ms p95=3001.8ms p99=3166.8ms rps=12.6 fail=0 s1=76 s2=16
+  -> cpuquota30 leastconn r3: avg=376.1ms p95=896.8ms p99=1068.6ms rps=40.5 fail=0 s1=197 s2=66
+  -> cpuquota30 leastconn r4: avg=593.6ms p95=1499.6ms p99=1712.8ms rps=27.2 fail=0 s1=140 s2=42
+  -> cpuquota30 leastconn r5: avg=591.4ms p95=1517.6ms p99=1629.6ms rps=27.4 fail=0 s1=141 s2=40
+  -> cpuquota30 weighted r1: avg=800.2ms p95=1088.6ms p99=1185.5ms rps=18.6 fail=0 s1=97 s2=32
+  -> cpuquota30 weighted r2: avg=543.1ms p95=1789.7ms p99=2246.2ms rps=25.3 fail=0 s1=127 s2=43
+  -> cpuquota30 weighted r3: avg=581.4ms p95=1782.1ms p99=2070.0ms rps=27.1 fail=0 s1=135 s2=45
+  -> cpuquota30 weighted r4: avg=541.7ms p95=1685.9ms p99=2182.4ms rps=25.3 fail=0 s1=126 s2=42
+  -> cpuquota30 weighted r5: avg=807.8ms p95=1124.3ms p99=1479.6ms rps=17.9 fail=0 s1=94 s2=31
+=== 2026-12-15T12:12:57Z Kosul: server1_down ===
+  -> server1_down roundrobin r1: avg=661.1ms p95=859.2ms p99=878.6ms rps=22.2 fail=0 s1=0 s2=150
+  -> server1_down roundrobin r2: avg=536.1ms p95=624.9ms p99=640.7ms rps=27.6 fail=0 s1=0 s2=182
+  -> server1_down roundrobin r3: avg=837.2ms p95=2885.3ms p99=3043.0ms rps=15.6 fail=19 s1=0 s2=86
+  -> server1_down roundrobin r4: avg=942.0ms p95=1078.3ms p99=1089.8ms rps=16.2 fail=0 s1=0 s2=115
+  -> server1_down roundrobin r5: avg=1764.7ms p95=2910.2ms p99=2954.4ms rps=8.1 fail=0 s1=0 s2=65
+  -> server1_down leastconn r1: avg=997.2ms p95=1160.4ms p99=1228.5ms rps=13.8 fail=0 s1=0 s2=100
+  -> server1_down leastconn r2: avg=1102.3ms p95=1673.7ms p99=1801.6ms rps=14.3 fail=0 s1=0 s2=102
+  -> server1_down leastconn r3: avg=507.9ms p95=1531.7ms p99=1834.1ms rps=43.9 fail=186 s1=0 s2=80
+  -> server1_down leastconn r4: avg=1048.2ms p95=1242.0ms p99=1337.4ms rps=13.8 fail=0 s1=0 s2=100
+  -> server1_down leastconn r5: avg=2001.7ms p95=3079.2ms p99=3079.4ms rps=7.5 fail=0 s1=0 s2=61
+  -> server1_down weighted r1: avg=1198.8ms p95=1736.4ms p99=1784.3ms rps=12.4 fail=0 s1=0 s2=91
+  -> server1_down weighted r2: avg=896.9ms p95=1331.6ms p99=1388.1ms rps=16.9 fail=0 s1=0 s2=119
+  -> server1_down weighted r3: avg=919.5ms p95=1607.0ms p99=1695.6ms rps=16.4 fail=0 s1=0 s2=116
+  -> server1_down weighted r4: avg=554.4ms p95=696.2ms p99=793.9ms rps=27.1 fail=0 s1=0 s2=181
+  -> server1_down weighted r5: avg=594.2ms p95=724.4ms p99=787.3ms rps=24.9 fail=0 s1=0 s2=168
+=== 2026-12-15T12:16:18Z Kosul: server2_down ===
+  -> server2_down roundrobin r1: avg=621.2ms p95=1034.3ms p99=1129.0ms rps=23.6 fail=0 s1=156 s2=0
+  -> server2_down roundrobin r2: avg=1060.0ms p95=1349.9ms p99=1471.0ms rps=14.1 fail=0 s1=101 s2=0
+  -> server2_down roundrobin r3: avg=567.3ms p95=679.4ms p99=714.2ms rps=27.3 fail=0 s1=180 s2=0
+  -> server2_down roundrobin r4: avg=568.6ms p95=710.9ms p99=743.8ms rps=27.1 fail=0 s1=179 s2=0
+  -> server2_down roundrobin r5: avg=573.5ms p95=693.9ms p99=737.9ms rps=26.6 fail=0 s1=178 s2=0
+  -> server2_down leastconn r1: avg=1069.6ms p95=1187.4ms p99=1248.1ms rps=13.5 fail=0 s1=98 s2=0
+  -> server2_down leastconn r2: avg=1836.9ms p95=2906.5ms p99=3046.7ms rps=7.1 fail=0 s1=59 s2=0
+  -> server2_down leastconn r3: avg=1150.1ms p95=3496.4ms p99=3654.3ms rps=12.1 fail=47 s1=32 s2=0
+  -> server2_down leastconn r4: avg=1008.8ms p95=2725.9ms p99=2911.7ms rps=17.4 fail=75 s1=32 s2=0
+  -> server2_down leastconn r5: avg=1099.2ms p95=1580.1ms p99=1663.3ms rps=13.4 fail=0 s1=98 s2=0
+  -> server2_down weighted r1: avg=896.9ms p95=1429.0ms p99=1623.0ms rps=14.2 fail=0 s1=103 s2=0
+  -> server2_down weighted r2: avg=1033.8ms p95=1162.1ms p99=1204.1ms rps=13.6 fail=0 s1=99 s2=0
+  -> server2_down weighted r3: avg=991.8ms p95=1129.1ms p99=1183.7ms rps=13.6 fail=0 s1=99 s2=0
+  -> server2_down weighted r4: avg=1385.3ms p95=2078.9ms p99=2143.8ms rps=10.3 fail=0 s1=78 s2=0
+  -> server2_down weighted r5: avg=1047.0ms p95=1560.1ms p99=1588.5ms rps=14.0 fail=0 s1=101 s2=0
+[OK] Ozet: /opt/a19-router/results/benchmark_summary.csv
+[OK] Benchmark tamamlandi.

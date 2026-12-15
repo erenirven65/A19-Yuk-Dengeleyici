@@ -1,0 +1,18 @@
+[Unit]
+Description=A19 Load Balancer Web Management Panel (LAN2 Restricted via nftables)
+After=network-online.target haproxy.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=nobody
+Group=nogroup
+ExecStart=/usr/bin/python3 /opt/a19-router/panel.py
+Restart=on-failure
+RestartSec=3
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadOnlyPaths=/opt/a19-router
+
+[Install]
+WantedBy=multi-user.target

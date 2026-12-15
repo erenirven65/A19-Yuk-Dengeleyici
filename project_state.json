@@ -1,0 +1,24 @@
+{
+  "project": "A19-Yuk-Dengeleyici",
+  "title": "A19 – Yük Dengeleyici: İki Sunucu, Üç Algoritma",
+  "current_stage": 15,
+  "stages": {
+    "1_system_analysis": "done",
+    "2_virtualbox_and_isos": "done",
+    "3_create_vms": "done",
+    "4_configure_network": "done",
+    "5_install_backends": "done",
+    "6_haproxy_algorithms": "done",
+    "7_systemd_firewall_backup": "done",
+    "8_client_tests": "partial_linux_done_win11_blocked_by_nem",
+    "9_performance_benchmarks": "done",
+    "10_failure_healthcheck_tests": "done",
+    "11_os_mechanisms_strace_perf_proc": "done",
+    "12_charts_data_analysis": "done",
+    "13_report_and_presentation": "done",
+    "14_final_verification": "done",
+    "15_delivery_zip": "done"
+  },
+  "running_vms_note": "A19-Router, A19-Server1, A19-Server2 running headless for web panel (192.168.102.251:8080) & HAProxy stats (8404); A19-Client1 & A19-Client2 powered off to preserve host RAM.",
+  "client2_block_reason": "Host Windows 11 Hyper-V/VBS active (HypervisorPresent=True); VirtualBox 7.2.22 falls back to NEM mode where Windows 11 ISO triggers ACPI/MSR reset loop during WinPE boot (documented in VBox.log)."
+}

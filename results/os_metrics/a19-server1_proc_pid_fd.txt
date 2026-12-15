@@ -1,0 +1,11 @@
+total 0
+dr-x------ 2 a19app a19app  8 Dec 15 12:22 .
+dr-xr-xr-x 9 a19app a19app  0 Dec 15 12:22 ..
+lr-x------ 1 a19app a19app 64 Dec 15 12:22 0 -> /dev/null
+lrwx------ 1 a19app a19app 64 Dec 15 12:22 1 -> socket:[39513]
+lrwx------ 1 a19app a19app 64 Dec 15 12:22 2 -> socket:[39513]
+lrwx------ 1 a19app a19app 64 Dec 15 12:22 3 -> anon_inode:[eventpoll]
+lrwx------ 1 a19app a19app 64 Dec 15 12:22 4 -> socket:[39516]
+lrwx------ 1 a19app a19app 64 Dec 15 12:53 5 -> socket:[39517]
+l-wx------ 1 a19app a19app 64 Dec 15 12:53 6 -> /var/log/a19-backend/backend.log
+lrwx------ 1 a19app a19app 64 Dec 15 12:53 7 -> socket:[39527]

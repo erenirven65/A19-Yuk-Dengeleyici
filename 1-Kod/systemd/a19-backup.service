@@ -1,0 +1,10 @@
+[Unit]
+Description=A19 Nightly Backup from Server1 to Server2
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/a19-backup.sh
+StandardOutput=journal
+StandardError=journal

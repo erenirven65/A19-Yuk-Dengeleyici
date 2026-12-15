@@ -1,0 +1,8 @@
+MainPID=5464
+CPUQuotaPerSecUSec=1s
+MemoryMax=536870912
+User=a19app
+Group=a19app
+PrivateTmp=yes
+ProtectSystem=strict
+NoNewPrivileges=yes

@@ -1,0 +1,10 @@
+[Unit]
+Description=Run A19 Server1 Backup Nightly at 02:00
+
+[Timer]
+OnCalendar=*-*-* 02:00:00
+Persistent=true
+Unit=a19-backup.service
+
+[Install]
+WantedBy=timers.target

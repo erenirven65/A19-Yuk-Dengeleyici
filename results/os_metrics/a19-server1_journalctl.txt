@@ -1,0 +1,80 @@
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56294 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,717 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=37.124 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56306 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56312 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56320 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56340 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56336 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56362 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,810 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=43.985 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,821 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=32.117 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,839 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=13.857 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,883 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=43.385 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56356 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,875 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=17.592 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56372 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,924 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=12.653 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,957 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=13.292 client=192.168.101.251
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56346 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56394 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:16 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,986 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=10.474 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:16,995 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=70.067 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,011 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=54.220 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56380 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,008 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=13.090 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,044 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=12.610 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,044 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=15.973 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,057 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=12.436 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56406 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56398 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56418 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56444 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56460 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56430 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,137 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=40.469 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56474 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56482 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56506 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56500 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56492 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,207 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=37.772 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,209 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=51.478 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,249 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=11.635 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56514 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,275 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=13.263 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,284 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=34.830 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,306 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=13.085 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56534 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,339 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=31.355 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,337 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=14.490 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,360 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=15.803 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56518 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,373 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=11.543 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,410 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=14.422 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,413 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=30.466 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,441 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=27.868 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56544 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56570 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56554 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56574 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,508 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=28.436 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56614 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,548 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=36.010 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56590 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56624 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56636 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56658 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56640 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,598 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=25.677 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56650 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56598 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: 2026-12-15 12:53:17,630 [INFO] a19.backend server=Server1 work iterations=20000 duration_ms=13.173 client=192.168.101.251
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56668 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56680 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56684 - "GET /api/work?iterations=20000 HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56696 - "GET /api/metrics HTTP/1.1" 200 OK
+Dec 15 12:53:17 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56698 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:18 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56704 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:19 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56718 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:21 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56726 - "GET /health HTTP/1.0" 200 OK
+Dec 15 12:53:22 a19-server1 uvicorn[5464]: INFO:     192.168.101.251:56738 - "GET /health HTTP/1.0" 200 OK
